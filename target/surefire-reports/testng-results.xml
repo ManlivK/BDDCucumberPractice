@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results skipped="0" failed="0" ignored="0" total="2" passed="2">
+  <reporter-output>
+  </reporter-output>
+  <suite name="Surefire suite" duration-ms="393" started-at="2025-07-12T18:54:32Z" finished-at="2025-07-12T18:54:33Z">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:cucumberOptions.TestNGTestRunner@2c9f9fb0]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:cucumberOptions.TestNGTestRunnerTest@2096442d]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test name="Surefire test" duration-ms="393" started-at="2025-07-12T18:54:32Z" finished-at="2025-07-12T18:54:33Z">
+      <class name="cucumberOptions.TestNGTestRunner">
+        <test-method status="PASS" signature="setUpClass()[pri:0, instance:cucumberOptions.TestNGTestRunner@2c9f9fb0]" name="setUpClass" is-config="true" duration-ms="248" started-at="2025-07-12T18:54:32Z" finished-at="2025-07-12T18:54:32Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method status="PASS" signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:cucumberOptions.TestNGTestRunner@2c9f9fb0]" name="runScenario" duration-ms="107" started-at="2025-07-12T18:54:32Z" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-12T18:54:33Z">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Search Experience for product search in both home and offers page"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Optional[Search and place order for Products]"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method status="PASS" signature="tearDownClass()[pri:0, instance:cucumberOptions.TestNGTestRunner@2c9f9fb0]" name="tearDownClass" is-config="true" duration-ms="6" started-at="2025-07-12T18:54:33Z" finished-at="2025-07-12T18:54:33Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- cucumberOptions.TestNGTestRunner -->
+      <class name="cucumberOptions.TestNGTestRunnerTest">
+        <test-method status="PASS" signature="setUpClass()[pri:0, instance:cucumberOptions.TestNGTestRunnerTest@2096442d]" name="setUpClass" is-config="true" duration-ms="9" started-at="2025-07-12T18:54:33Z" finished-at="2025-07-12T18:54:33Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method status="PASS" signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:cucumberOptions.TestNGTestRunnerTest@2096442d]" name="runScenario" duration-ms="7" started-at="2025-07-12T18:54:33Z" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-12T18:54:33Z">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Search Experience for product search in both home and offers page"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Optional[Search and place order for Products]"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method status="PASS" signature="tearDownClass()[pri:0, instance:cucumberOptions.TestNGTestRunnerTest@2096442d]" name="tearDownClass" is-config="true" duration-ms="1" started-at="2025-07-12T18:54:33Z" finished-at="2025-07-12T18:54:33Z">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- cucumberOptions.TestNGTestRunnerTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
